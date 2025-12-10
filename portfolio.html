@@ -1,0 +1,351 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section text-center">
+        <div class="container">
+            <img src="src/myface.jpg" alt="Profile Photo" class="profile-img mb-4" width="400px" height="400px">
+            <h1 class="mb-3">Jason Chen</h1>
+            <p class="lead mb-3">Software Developer | Tech Enthusiast</p>
+            <p class="mb-4">Computer Science Student passionate about technology and innovation</p>
+            <a href="#contact" class="btn btn-primary btn-lg me-2">Contact Me</a>
+            <a href="#projects" class="btn btn-outline-primary btn-lg">View Projects</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">About Me</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <p>I am a dedicated software developer with a strong academic background in Computing. Throughout my studies, I have gained experience in software development, databases, web technologies, and cloud computing.</p>
+                    <p>I enjoy solving problems and building applications that make a differece. My goal is to continue learning and growing as a developer while working on meaningful projects.</p>
+                    <p>When I'm not coding, I enjoy exploring new technologies, reading, and playing games.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Education</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="accordion" id="educationAccordion">
+                        <!-- 1st Year -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#year1">
+                                    1st Year
+                                </button>
+                            </h2>
+                            <div id="year1" class="accordion-collapse collapse show" data-bs-parent="#educationAccordion">
+                                <div class="accordion-body">
+                                    <table class="table">
+                                        <tbody>
+                                            <tr><td>Computer Architecture</td><td><span class="badge bg-success">A</span></td></tr>
+                                            <tr><td>Critical Skills Development</td><td><span class="badge bg-info">B+</span></td></tr>
+                                            <tr><td>Business & Information Systems</td><td><span class="badge bg-info">B</span></td></tr>
+                                            <tr><td>Discrete Mathematics</td><td><span class="badge bg-success">A</span></td></tr>
+                                            <tr><td>Software Development 1</td><td><span class="badge bg-success">A</span></td></tr>
+                                            <tr><td>Visual Design & User Experience</td><td><span class="badge bg-info">B+</span></td></tr>
+                                            <tr><td>Social Media Communications</td><td><span class="badge bg-info">B+</span></td></tr>
+                                            <tr><td>Database Fundamentals</td><td><span class="badge bg-info">B+</span></td></tr>
+                                            <tr><td>Operating Systems Fundamentals</td><td><span class="badge bg-info">B+</span></td></tr>
+                                            <tr><td>Statistics</td><td><span class="badge bg-success">A</span></td></tr>
+                                            <tr><td>Software Development 2</td><td><span class="badge bg-success">A</span></td></tr>
+                                            <tr><td>Object Oriented Systems Analysis</td><td><span class="badge bg-success">A</span></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2nd Year -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#year2">
+                                    2nd Year
+                                </button>
+                            </h2>
+                            <div id="year2" class="accordion-collapse collapse" data-bs-parent="#educationAccordion">
+                                <div class="accordion-body">
+                                    <table class="table">
+                                        <tbody>
+                                            <tr><td>Advanced Database Technologies</td><td><span class="badge bg-success">A</span></td></tr>
+                                            <tr><td>Discrete Mathematics 2</td><td><span class="badge bg-success">A</span></td></tr>
+                                            <tr><td>Network Fundamentals</td><td><span class="badge bg-success">A</span></td></tr>
+                                            <tr><td>Software Quality Assurance & Testing</td><td><span class="badge bg-success">A</span></td></tr>
+                                            <tr><td>Software Development 3</td><td><span class="badge bg-success">A</span></td></tr>
+                                            <tr><td>Client Side Web Development</td><td><span class="badge bg-info">B+</span></td></tr>
+                                            <tr><td>Database Admin & Analysis</td><td><span class="badge bg-info">B+</span></td></tr>
+                                            <tr><td>Management Science</td><td><span class="badge bg-success">A</span></td></tr>
+                                            <tr><td>Routing & Switching Essentials</td><td><span class="badge bg-success">A</span></td></tr>
+                                            <tr><td>Second Year Software Project</td><td><span class="badge bg-success">A</span></td></tr>
+                                            <tr><td>Information Security</td><td><span class="badge bg-info">B+</span></td></tr>
+                                            <tr><td>Software Development 4</td><td><span class="badge bg-success">A</span></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3rd Year -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#year3">
+                                    3rd Year
+                                </button>
+                            </h2>
+                            <div id="year3" class="accordion-collapse collapse" data-bs-parent="#educationAccordion">
+                                <div class="accordion-body">
+                                    <table class="table">
+                                        <tbody>
+                                            <tr><td>Data Structures & Algorithms</td><td><span class="badge bg-success">A</span></td></tr>
+                                            <tr><td>Cloud Services & Distributed Computing</td><td><span class="badge bg-warning">C+</span></td></tr>
+                                            <tr><td>Big Data Technologies</td><td><span class="badge bg-info">B+</span></td></tr>
+                                            <tr><td>Innovation & Entrepreneurship</td><td><span class="badge bg-warning">C+</span></td></tr>
+                                            <tr><td>Operating Systems</td><td><span class="badge bg-info">B+</span></td></tr>
+                                            <tr><td>Server Side Web Development</td><td><span class="badge bg-warning">C+</span></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4th Year -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#year4">
+                                    4th Year (In Progress)
+                                </button>
+                            </h2>
+                            <div id="year4" class="accordion-collapse collapse" data-bs-parent="#educationAccordion">
+                                <div class="accordion-body">
+                                    <table class="table">
+                                        <tbody>
+                                            <tr><td>DevOps</td><td><span class="badge bg-secondary">In Progress</span></td></tr>
+                                            <tr><td>Software Architecture</td><td><span class="badge bg-secondary">In Progress</span></td></tr>
+                                            <tr><td>Data Visualisation</td><td><span class="badge bg-secondary">In Progress</span></td></tr>
+                                            <tr><td>Enterprise Performance Architecture</td><td><span class="badge bg-secondary">In Progress</span></td></tr>
+                                            <tr><td>Final Year Project</td><td><span class="badge bg-secondary">In Progress</span></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Projects</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">E-Commerce Website with Django</h3>
+                            <p class="card-text">A django based e-Commerce website with practice using azure repos</p>
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#project1Modal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">FindMyWay Hospital Appointment Django App</h3>
+                            <p class="card-text">Another Django based website with appointment reminders and help with guiding people to appointment locations</p>
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#project2Modal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Work Experience</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5>On site factory worker</h5>
+                            <h6 class="text-muted">Smurfit Westrock (Rebranded from Smurfit Kappa)</h6>
+                            <p class="text-muted"><i class="far fa-calendar"></i> Jun 2025 - Aug 2025</p>
+                            <p>Factory operations and production support during summer placement.</p>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5>On site factory worker</h5>
+                            <h6 class="text-muted">Smurfit Kappa</h6>
+                            <p class="text-muted"><i class="far fa-calendar"></i> Jun 2024 - Aug 2024</p>
+                            <p>Gained hands-on experience in factory operations and manufacturing processes.</p>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5>Food Counter Attendant</h5>
+                            <h6 class="text-muted">Mao at Home Ballinteer</h6>
+                            <p class="text-muted"><i class="far fa-calendar"></i> Aug 2022 - Apr 2024</p>
+                            <p>Provided excellent customer service and maintained high standards in food preparation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Hobbies & Interests</h2>
+            <div class="row text-center">
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <i class="fas fa-book fa-3x text-primary mb-3"></i>
+                    <h5>Reading</h5>
+                    <p>Manga, Manhwa & Manhua</p>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <i class="fas fa-gamepad fa-3x text-primary mb-3"></i>
+                    <h5>Gaming</h5>
+                    <p>Hardcore MMORPG player</p>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <i class="fas fa-hiking fa-3x text-primary mb-3"></i>
+                    <h5>Outdoors</h5>
+                    <p>Traveling</p>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <i class="fas fa-music fa-3x text-primary mb-3"></i>
+                    <h5>Music</h5>
+                    <p>Various genres</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Contact Me</h2>
+            <div class="text-center">
+                <p class="lead mb-4">I'm always interested in hearing about new opportunities and projects.</p>
+                <button class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#contactModal">
+                    <i class="fas fa-envelope"></i> Get Contact Info
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">&copy; <span id="currentYear"></span> Jason Chen. All rights reserved.</p>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal fade" id="project1Modal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">E-Commerce Website with Django</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h6>Project Overview</h6>
+                    <p>A django based website that was built with me and other two people, it imitated an e-commerce website where you could manage stock, compare the prices, advanced searching & filtering, 2-factor authentication, as well as a 3rd party chat system</p>
+                    <h6>Technologies</h6>
+                    <span class="badge bg-primary me-2">Django</span>
+                    <span class="badge bg-primary me-2">CSS</span>
+                    <span class="badge bg-primary">MS authentication</span>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- second Project Modal -->
+    <div class="modal fade" id="project2Modal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">FindMyWay Hospital Appointment Django App</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h6>Project Overview</h6>
+                    <p>A Django based website that was built with a team for my hackathon, it had the function of reminding patients where and when their appoinments were all in one app with a function to open google maps based off the appointment object's location. It also had QR code scanning as well as email reminders</p>
+                    <h6>Technologies</h6>
+                    <span class="badge bg-primary me-2">Django</span>
+                    <span class="badge bg-primary me-2">QR code scanning</span>
+                    <span class="badge bg-primary">Gmail services</span>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div class="modal fade" id="contactModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Contact Information</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p><i class="fas fa-envelope"></i> <strong>Email:</strong> jasonchenchen2003@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> <strong>Phone:</strong> +353 899 404 393</p>
+                    <p><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> Dublin, Ireland</p>
+                    <p><i class="fab fa-linkedin"></i> <strong>LinkedIn:</strong> https://www.linkedin.com/in/jason-chenchen2003/</p>
+                    <p><i class="fab fa-github"></i> <strong>GitHub:</strong> https://github.com/jasonchentud/</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
